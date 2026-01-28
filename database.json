@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@gmail.com",
+    "password": "Pankaj@123"
+  },
+  {
+    "id": 1768287851537,
+    "name": "Karan Verma",
+    "email": "karan.verma@gmail.com",
+    "password": "Param123"
+  },
+  {
+    "id": 1768291772861,
+    "name": "Sahil Mehta",
+    "email": "sahil.mehta@gmail.com",
+    "password": "Vraj@123"
+  },
+  {
+    "id": 1768294162933,
+    "name": "Ankit Yadav",
+    "email": "ankit.yadav@gmail.com",
+    "password": "Ravi"
+  },
+  {
+    "id": 1768294355009,
+    "name": "Rohit Malhotra",
+    "email": "rohit.malhotra@gmail.com",
+    "password": "$2b$10$E6IZookinBqBC81/bJ1ttOwvQwgnDerbJfibp.mzk4Ef5//wLfve2"
+  },
+  {
+    "id": 1768900560707,
+    "name": "Deepak Singh",
+    "email": "deepak.singh@gmail.com",
+    "password": "Amit@123"
+  },
+  {
+    "id": 1769151840799,
+    "name": "Nikhil Patel",
+    "email": "nikhil.patel@gmail.com",
+    "password": "Om@123"
+  }
+]
